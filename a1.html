@@ -8,7 +8,7 @@
 	<!-- Basic Page Needs
   ================================================== -->
 	<meta charset="utf-8">
-	<title>經管系</title>
+	<title>113570056 吳和堉</title>
 	<meta name="description" content="">
 	<meta name="author" content="">
 
@@ -23,6 +23,7 @@
 	<link rel="stylesheet" href="stylesheets/layout.css">
     <link rel="stylesheet" href="stylesheets/flexslider.css">
     <link rel="stylesheet" href="stylesheets/prettyPhoto.css">
+    <link rel="stylesheet" href="stylesheets/mystyle.css">
     
     <!-- CSS
   ================================================== -->
@@ -40,6 +41,55 @@
 	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 	<link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
 	<link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
+  <script>
+    function show()
+    {
+      money = 0
+      //// printer //////////////////
+      if(c1.checked==true)
+      {
+        money += 45000
+      }
+      if (c2.checked==true)
+      {
+        money += 65000
+      }
+      if(c3.checked==true)
+      {
+        money += 5000
+      }
+
+      ////screen////
+      if(r1.checked==true)
+      {
+        money += 25000
+      }
+      else if(r2.checked==true)
+      
+      {
+        money += 15000
+      }
+      else if(r3.checked==true)
+      {
+        money += 7000
+      }
+      ////output///////////
+      if(r4.checked==true)
+      {
+        money += 9000
+      }
+      else if(r5.checked==true)
+      
+      {
+        money += 5000
+      }
+      else if(r6.checked==true)
+      {
+        money += 4000
+      }
+      alert("總金額為" + money + "元")
+    }
+  </script>
 
 </head>
 <body class="wrap">
@@ -119,9 +169,34 @@
 </div>
 
 <div class="tagline">
-      <p>Welcome to <strong>Icebrrrg</strong>, a free responsive website template that is cool as ice.<br />
-        Simple. Minimal. Easy-to-use.
+      <p class="b1">
+        單選，複選
+        <hr>
+      <p class="b1">
+        印表機
+        <br><input id="c1" type="checkbox">HP COLOR LJ-2500L：45,000元
+        <br><input id="c2" type="checkbox">HP COLOR LJ-2500N：65,000元
+        <br><input id="c3" type="checkbox">HP DJ5550噴墨印表 ：5,000元
       </p>
+      </p>
+      <p class="b1">
+        液晶螢幕
+        <br><input name="wu" id="r1" type="radio">18"TFT LCD：25,000元
+        <br><input name="wu" id="r2" type="radio">17"TFT LCD：15,000元
+        <br><input name="wu" id="r3" type="radio">15"TFT LCD：7,000元
+      </p>
+      <p class="b1">
+        其它項目
+        <br><input name="why" id="r4" type="radio">記憶体512MBDDR：9,000元
+        <br><input name="why" id="r5" type="radio">CD-RW燒錄器W48：5,000元
+        <br><input name="why" id="r6" type="radio">Seagate硬碟 80GB：4,000元
+      </p>
+      <p>
+        <input type="button" class="b1" value="購買" onclick="show()">
+      </p>
+      
+
+      
         </div>
 
 		</div><!-- container -->
